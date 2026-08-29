@@ -1,0 +1,16 @@
+# The dsh-models-filter bundle patch: one insert over the composed profile root.
+#
+# The row's only job is discovery. The web client-module scan keys off
+# ACTIVATED loader entries — it matches each entry's `name` against installed
+# packages declaring `dsh.client` — so without this row the browser half would
+# never join the boot graph. The host half itself (lib/index.js) is a
+# deliberate no-op marker; all behavior lives in the client bundle.
+#
+# `id` namespaces the row for later patch layers (a user profile
+# cordis.patch.yml can disable it with `{ id: models-filter, disabled: true }`);
+# `name` must equal this package's name exactly — that is the string the
+# client-module scan resolves.
+
+- insert:
+    - id: models-filter
+      name: dsh-models-filter
