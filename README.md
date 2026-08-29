@@ -5,13 +5,13 @@ model-list pane** of the composer model menu. The root Model/Effort pane and
 every other part of the menu stay exactly as shipped.
 
 > [!CAUTION]
-> This plugin has been **fully vibe-coded** with **GLM-5.3-FLASH** (Ox Alpha).
-> It was a simple exercise to try out the LLM during its free test phase.
-> (Everything came straight from the LLM — code, comments, readme, etc.)
+> This plugin has been **fully vibe-coded** with **GLM-5.3-FLASH** (Ox Alpha).  
+> It was a simple exercise to try out the LLM during its free test phase.  
+> _(Everything came straight from the LLM — code, comments, readme, etc.)_  
 > I don't have any experience writing DSH plugins, so I can't vouch for the code quality.
 
 > [!NOTE]
-> I'm not a big fan of how the CSS classes are used inside the plugin, especially the const `C = {}` map, because in future versions of DSH the class hash prefix may change and this will break the plugin.
+> I'm not a big fan of how the CSS classes are used inside the plugin, especially the const `C = {}` map, because in future versions of DSH the class hash prefix may change and this will break the plugin.  
 > So this plugin is actually dependent on DSH's 0.1.1-rc.2 version.
 
 ## Install
